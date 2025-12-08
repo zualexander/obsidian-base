@@ -1,0 +1,5 @@
+{
+  "folder": "daily",
+  "template": "/templates/daily-notes/{{date}}",
+  "format": "YYYY/YYYY-MM/YYYY-MM-DD"
+}
